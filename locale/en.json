@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "One-pass compaction",
+    "description": "Prune and summarize in one transaction at the model-request pre-step, keeping the official retained tail and summarizing older ranges, so a large context pays one cache rebuild instead of a separate prune and summary."
+  }
+}
