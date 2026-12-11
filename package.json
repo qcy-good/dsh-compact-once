@@ -1,0 +1,39 @@
+{
+  "name": "dsh-compact-once",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Prune and summarize in one compaction transaction at a turn boundary, so a large context pays one cache rebuild instead of a standalone prune followed by a summary.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "compaction",
+    "context",
+    "cache"
+  ],
+  "license": "MIT",
+  "author": "qcy-good",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qcy-good/dsh-compact-once.git"
+  },
+  "homepage": "https://github.com/qcy-good/dsh-compact-once#readme",
+  "bugs": {
+    "url": "https://github.com/qcy-good/dsh-compact-once/issues"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "selftest.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

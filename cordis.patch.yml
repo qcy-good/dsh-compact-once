@@ -1,0 +1,13 @@
+# Mount the dsh-compact-once bundle in this profile.
+- insert:
+    - id: dsh-compact-once
+      name: dsh-compact-once
+      config:
+        enabled: true
+        triggerRatio: 0.6
+        retainRatio: null
+        retainTokens: null
+        minTotalTokens: 100000
+        cooldownMs: 60000
+        dryRun: false
+        debug: false
