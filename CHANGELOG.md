@@ -8,3 +8,4 @@
 - 表面位置选区间（跳过节点 0 的 system/message），工具配对边界被拒时左移重试。
 - `dryRun` 只计算并记录；`debug` 写入 `~/.dsh/dsh-compact-once.log`。
 - 自检 11 条：配置归一化、官方 retain 公式、触发判定、区间选择与非法输入。
+- 插件管理页简介使用中文（`package.json` description），与容器要求一致。

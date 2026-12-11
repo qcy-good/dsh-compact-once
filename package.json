@@ -2,7 +2,7 @@
   "name": "dsh-compact-once",
   "version": "0.1.0",
   "type": "module",
-  "description": "Prune and summarize in one compaction transaction at a turn boundary, so a large context pays one cache rebuild instead of a standalone prune followed by a summary.",
+  "description": "把剪枝和摘要合成一次事务：在模型请求前的 pre-step 先剪枝，再按官方口径保留尾巴并摘要老区间，省掉独立剪枝的缓存重建。",
   "keywords": [
     "dsh",
     "dsh-plugin",
