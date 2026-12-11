@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "One-pass compaction",
-    "description": "Prune and summarize in one transaction at the model-request pre-step, keeping the official retained tail and summarizing older ranges, so a large context pays one cache rebuild instead of a separate prune and summary."
+    "title": "Compact once",
+    "description": "Prunes tool results and summarizes older history in one pre-step transaction, avoiding the separate prune cache rebuild. Production run: 635,892 -> 171,318 tokens; combined test: 441,918 -> 226,498."
   }
 }

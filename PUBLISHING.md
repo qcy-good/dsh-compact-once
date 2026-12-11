@@ -6,7 +6,7 @@
 
 | 项 | 状态 |
 |---|---|
-| 源码仓库 | `https://github.com/qcy-good/dsh-compact-once`（public，`main`，无 LICENSE） |
+| 源码仓库 | `https://github.com/qcy-good/dsh-compact-once`（public，`main`，无 LICENSE 文件；package 标 MIT） |
 | 安装态（本机） | `link:C:/Users/Yang/Desktop/DshPlugin/dsh-compact-once` → 市场归为 `linked`，看不到自己的「有新版本」徽标 |
 | 安装串（对外） | `dsh plugin --profile web add github:qcy-good/dsh-compact-once` |
 | 仓库 topic | `dsh-plugin`、`deepseek-harness` |
@@ -15,11 +15,19 @@
 | 版本说明 | GitHub Release 跟随 `package.json` 的 `version`；当前 v0.1.0 |
 | npm | 不发布 |
 
-## 二、发一版摘要
+## 二、卖点（写进市场条目的口径）
+
+- 剪枝+摘要一次事务，只付一次缓存重建，而不是内置路径的两次失效；
+- 生产实测（0.6）：635,892 → 171,318 tokens；同次 14 条 prune 遮挡 79,152，summary 遮挡 354,635/410；
+- 组合实测（强制 0.1）：441,918 → 226,498 tokens；
+- 保留口径与内置一致（16% → 126,812），抢在内置 727,040 之前触发；
+- `dryRun`/`debug` 可观测，失败不影响 Host。
+
+## 三、发一版摘要
 
 改 `package.json` 的 `version` → 推 `main` → 建同名 Release（tag `v<version>`，正文写人话）。脚本、40 位 sha、4 KB 上限、24 小时生效延迟都在 `..\docs\发版与市场.md` 第 2 节；本插件 `-Release` 只打本地 tag，推送需手动。
 
-## 三、本插件相关文件
+## 四、本插件相关文件
 
 | 文件 | 作用 |
 |---|---|
@@ -28,7 +36,7 @@
 | `PUBLISHING.md` | 本文件 |
 | `icon.svg` / `assets/` | 暂无；市场 tile 用默认，后续可补 GitHub 托管位图 |
 
-## 四、待办
+## 五、待办
 
 - 2026-12-13 提市场 PR（两条一起，最多 3 条）：`data/plugins/qcy-good__dsh-compact-once.yml`；
 - 市场数据上游 CI 每日抓取 + 本地缓存，合并后最长 24 小时可见；
